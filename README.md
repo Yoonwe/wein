@@ -1,15 +1,13 @@
-# AI 对话沉淀仓库 v4
+# AI 对话沉淀仓库
 
 适合所有 AI 软件的统一聊天沉淀仓库。把和任何 AI（Marvis、元宝、豆包、Muse、ChatGPT 等）的对话，按同一套规范导出、脱敏、归档，形成可持续积累的个人数据资产。可以无限重复用：每加一个 AI，只加一个目录，不改结构。
-
-> 本仓库是推倒重做（v4）。旧的 `marvis-VVVVV/` 平铺结构、旧的 `AI-Dialogue-Backup/export.py` / `ai-backup.ps1` / `config.example.json` 已全部删除，不保留旧逻辑。405 条旧 Marvis 记录已按新结构重建，内容本身没有删除。
 
 ## 目录结构
 
 ```
 wein/
 ├── README.md                 # 本说明
-├── FORMAT.md                 # 统一格式规范 v4
+├── FORMAT.md                 # 统一格式规范
 ├── PROMPT.md                 # 零变量通用一句话导入提示词（所有 AI 通用）
 ├── index.json                # 全局索引（各 AI 汇总 + watermark_date）
 ├── redaction-report.md       # 脱敏报告模板
@@ -45,7 +43,7 @@ wein/
 
 ## 脱敏
 
-所有凭据、Token、密钥一律打码为 `***REDACTED***`，绝不在仓库里放真实凭据。每次导出填写 `redaction-report.md`，只写凭据类型和命中次数，不写真实值。旧版曾硬编码凭据，已全部清空；已提交进历史的旧值必须轮换，并检查 GitHub secret scanning 告警。
+所有凭据、Token、密钥一律打码为 `***REDACTED***`，绝不在仓库里放真实凭据。每次导出填写 `redaction-report.md`，只写凭据类型和命中次数，不写真实值。如发现凭据已泄露，请立即轮换相关凭据，并检查 GitHub secret scanning 告警。
 
 ## 看板
 
