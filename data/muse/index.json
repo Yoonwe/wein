@@ -1,1 +1,33 @@
-{"active":1,"ai":"muse","date_range":["2026-12-29","2026-12-29"],"redacted_total":0,"scheduled":0,"sessions":[{"date":"2026-12-29","path":"data/muse/2026-12-29.md","rounds":97,"tags":["订阅","GitHub","Marvis看板","工作空间","头像","售后单抓取"],"title":"Muse 入门：订阅、GitHub 联动、Marvis 沉淀仓库与看板","type":"主动提问"}],"total_rounds":97,"total_sessions":1,"watermark_date":"2026-12-29"}
+{
+  "active": 1,
+  "ai": "muse",
+  "date_range": [
+    "2026-12-29",
+    "2026-12-29"
+  ],
+  "redacted_total": 5,
+  "scheduled": 0,
+  "sessions": [
+    {
+      "date": "2026-12-29",
+      "path": "data/muse/2026-12-29.md",
+      "rounds": 213,
+      "tags": [
+        "订阅",
+        "GitHub",
+        "Marvis看板",
+        "工作空间",
+        "头像",
+        "售后单抓取",
+        "影刀",
+        "飞书",
+        "每日建议"
+      ],
+      "title": "Muse 入门：订阅、GitHub 联动、Marvis 沉淀、影刀与飞书",
+      "type": "主动提问"
+    }
+  ],
+  "total_rounds": 213,
+  "total_sessions": 1,
+  "watermark_date": "2026-12-29"
+}
