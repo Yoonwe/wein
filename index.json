@@ -11,10 +11,22 @@
       "total_rounds": 4048,
       "total_sessions": 837,
       "watermark_date": "2026-12-29"
+    },
+    "muse": {
+      "active": 1,
+      "date_range": [
+        "2026-12-29",
+        "2026-12-29"
+      ],
+      "index": "data/muse/index.json",
+      "scheduled": 0,
+      "total_rounds": 97,
+      "total_sessions": 1,
+      "watermark_date": "2026-12-29"
     }
   },
   "generated": "2026-12-29",
-  "total_rounds": 4048,
-  "total_sessions": 837,
+  "total_rounds": 4145,
+  "total_sessions": 838,
   "watermark_date": "2026-12-29"
 }
