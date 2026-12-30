@@ -1,9 +1,9 @@
 {
-  "active": 1,
+  "active": 2,
   "ai": "muse",
   "date_range": [
     "2026-12-29",
-    "2026-12-29"
+    "2026-12-30"
   ],
   "redacted_total": 5,
   "scheduled": 0,
@@ -25,9 +25,25 @@
       ],
       "title": "Muse 入门：订阅、GitHub 联动、Marvis 沉淀、影刀与飞书",
       "type": "主动提问"
+    },
+    {
+      "date": "2026-12-30",
+      "path": "data/muse/2026-12-30.md",
+      "rounds": 16,
+      "tags": [
+        "宝安保租房",
+        "AI安全",
+        "邮箱登录",
+        "深圳房价",
+        "得房率",
+        "华强城",
+        "定时任务"
+      ],
+      "title": "宝安保租房队列纠正、AI 银行攻击、邮箱登录与深圳楼盘到手价",
+      "type": "主动提问"
     }
   ],
-  "total_rounds": 213,
-  "total_sessions": 1,
-  "watermark_date": "2026-12-29"
+  "total_rounds": 229,
+  "total_sessions": 2,
+  "watermark_date": "2026-12-30"
 }
