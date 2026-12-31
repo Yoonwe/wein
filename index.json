@@ -13,20 +13,20 @@
       "watermark_date": "2026-12-29"
     },
     "muse": {
-      "active": 2,
+      "active": 3,
       "date_range": [
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-31"
       ],
       "index": "data/muse/index.json",
       "scheduled": 0,
-      "total_rounds": 229,
-      "total_sessions": 2,
-      "watermark_date": "2026-12-30"
+      "total_rounds": 326,
+      "total_sessions": 3,
+      "watermark_date": "2026-12-31"
     }
   },
   "generated": "2026-12-31",
-  "total_rounds": 4285,
-  "total_sessions": 841,
-  "watermark_date": "2026-12-30"
+  "total_rounds": 4382,
+  "total_sessions": 842,
+  "watermark_date": "2026-12-31"
 }
