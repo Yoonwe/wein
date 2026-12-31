@@ -1,15 +1,15 @@
 {
   "ais": {
     "marvis": {
-      "active": 323,
+      "active": 324,
       "date_range": [
         "2026-05-23",
         "2026-12-29"
       ],
       "index": "data/marvis/index.json",
-      "scheduled": 514,
-      "total_rounds": 4048,
-      "total_sessions": 837,
+      "scheduled": 515,
+      "total_rounds": 4056,
+      "total_sessions": 839,
       "watermark_date": "2026-12-29"
     },
     "muse": {
@@ -25,8 +25,8 @@
       "watermark_date": "2026-12-30"
     }
   },
-  "generated": "2026-12-30",
-  "total_rounds": 4277,
-  "total_sessions": 839,
+  "generated": "2026-12-31",
+  "total_rounds": 4285,
+  "total_sessions": 841,
   "watermark_date": "2026-12-30"
 }
