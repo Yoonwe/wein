@@ -1,11 +1,11 @@
 {
-  "active": 2,
+  "active": 3,
   "ai": "muse",
   "date_range": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-31"
   ],
-  "redacted_total": 5,
+  "redacted_total": 7,
   "scheduled": 0,
   "sessions": [
     {
@@ -41,9 +41,29 @@
       ],
       "title": "宝安保租房队列纠正、AI 银行攻击、邮箱登录与深圳楼盘到手价",
       "type": "主动提问"
+    },
+    {
+      "date": "2026-12-31",
+      "path": "data/muse/2026-12-31.md",
+      "rounds": 97,
+      "tags": [
+        "个税专项附加扣除",
+        "Marvis投递提示词",
+        "Mac与Windows",
+        "Marvis桌面合并",
+        "Muse订阅支付",
+        "影刀监听脚本",
+        "OPC",
+        "wein记忆同步",
+        "SQL抢单租约",
+        "AI客服权限",
+        "补发货卡片"
+      ],
+      "title": "个税确认、订阅支付、影刀监听通道与补发货卡片权限申请",
+      "type": "主动提问"
     }
   ],
-  "total_rounds": 229,
-  "total_sessions": 2,
-  "watermark_date": "2026-12-30"
+  "total_rounds": 326,
+  "total_sessions": 3,
+  "watermark_date": "2026-12-31"
 }
