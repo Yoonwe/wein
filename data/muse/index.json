@@ -1,11 +1,11 @@
 {
-  "active": 3,
+  "active": 4,
   "ai": "muse",
   "date_range": [
     "2026-12-29",
-    "2026-12-31"
+    "2027-01-01"
   ],
-  "redacted_total": 7,
+  "redacted_total": 9,
   "scheduled": 0,
   "sessions": [
     {
@@ -61,9 +61,22 @@
       ],
       "title": "个税确认、订阅支付、影刀监听通道与补发货卡片权限申请",
       "type": "主动提问"
+    },
+    {
+      "date": "2027-01-01",
+      "path": "data/muse/2027-01-01.md",
+      "rounds": 5,
+      "tags": [
+        "Muse Windows安装包",
+        "微软商店白屏",
+        "离线安装包",
+        "定时任务"
+      ],
+      "title": "另一台电脑装 Muse：商店白屏、离线安装包与过期跟进",
+      "type": "主动提问"
     }
   ],
-  "total_rounds": 326,
-  "total_sessions": 3,
-  "watermark_date": "2026-12-31"
+  "total_rounds": 331,
+  "total_sessions": 4,
+  "watermark_date": "2027-01-01"
 }
