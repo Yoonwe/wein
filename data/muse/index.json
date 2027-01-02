@@ -3,10 +3,10 @@
   "ai": "muse",
   "date_range": [
     "2026-12-29",
-    "2027-01-01"
+    "2027-01-02"
   ],
   "redacted_total": 9,
-  "scheduled": 0,
+  "scheduled": 1,
   "sessions": [
     {
       "date": "2026-12-29",
@@ -74,9 +74,22 @@
       ],
       "title": "另一台电脑装 Muse：商店白屏、离线安装包与过期跟进",
       "type": "主动提问"
+    },
+    {
+      "date": "2027-01-02",
+      "path": "data/muse/2027-01-02.md",
+      "rounds": 2,
+      "tags": [
+        "定时小贴士",
+        "Ideas与Feed",
+        "房租账单",
+        "影刀企业授权到期"
+      ],
+      "title": "主聊天安静的一天：Ideas与Feed小贴士、房租与影刀授权期限提醒",
+      "type": "定时任务"
     }
   ],
-  "total_rounds": 331,
-  "total_sessions": 4,
-  "watermark_date": "2027-01-01"
+  "total_rounds": 333,
+  "total_sessions": 5,
+  "watermark_date": "2027-01-02"
 }
